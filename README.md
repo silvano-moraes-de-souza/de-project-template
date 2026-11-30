@@ -6,15 +6,15 @@
   <a href="https://github.com/silvano-moraes-de-souza/de-project-template/actions/workflows/ci.yml"><img src="https://github.com/silvano-moraes-de-souza/de-project-template/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <img src="https://img.shields.io/badge/python-3.11%2B-2a78d6" alt="Python 3.11+">
   <img src="https://img.shields.io/badge/license-MIT-52514e" alt="MIT">
-  <a href="https://github.com/silvano-moraes-de-souza/30-days-data-eng"><img src="https://img.shields.io/badge/30%20days-day%20XX-0b0b0b" alt="30 Days of Data & Software Engineering"></a>
+  <a href="https://github.com/silvano-moraes-de-souza/30-days-data-eng"><img src="https://img.shields.io/badge/30%20dias-dia%20XX-0b0b0b" alt="30 Dias de Dados e Engenharia de Software"></a>
 </p>
 
-> Starter layout for the 30 Days of Data & Software Engineering series
+> Layout inicial da série 30 Dias de Dados e Engenharia de Software
 
 <!-- template-only:start -->
-## Using this template
+## Como usar este template
 
-Every project in the series starts from here. One command creates the repo with the package renamed, the README filled, the banner rendered and the first commit made:
+Todo projeto da série começa daqui. Um comando cria o repositório com o pacote renomeado, o README preenchido, o banner renderizado e o primeiro commit feito:
 
 ```bash
 uv run python scripts/new_project.py ../ecommerce-data-pipeline \
@@ -23,47 +23,47 @@ uv run python scripts/new_project.py ../ecommerce-data-pipeline \
   --stack Python PostgreSQL Docker
 ```
 
-What comes with it:
+O que vem junto:
 
-| Piece | Where |
+| Peça | Onde |
 |---|---|
-| Benchmark harness (wall time, peak RSS, machine info, git sha) | `bench/harness.py` |
-| Chart renderer for benchmark JSON | `bench/plot.py` |
-| Animated banner (SVG + CSS, no JavaScript, renders on GitHub); swap `--scene` for one that shows the project | `scripts/animated_banner.py` |
-| README rules every project must meet | [`docs/README_RULES.md`](docs/README_RULES.md) |
-| CI: ruff + pytest on Python 3.11 to 3.13, Docker build | `.github/workflows/ci.yml` |
-| Dependabot, issue and PR templates | `.github/` |
-| Docker image with uv, non-root user | `Dockerfile` |
+| Harness de benchmark (tempo de parede, pico de RSS, dados da máquina, sha do git) | `bench/harness.py` |
+| Renderizador de gráficos para o JSON do benchmark | `bench/plot.py` |
+| Banner animado (SVG + CSS, sem JavaScript, renderiza no GitHub); troque `--scene` por uma que mostre o projeto | `scripts/animated_banner.py` |
+| Regras de README que todo projeto precisa cumprir | [`docs/README_RULES.md`](docs/README_RULES.md) |
+| CI: ruff + pytest em Python 3.11 a 3.13, build Docker | `.github/workflows/ci.yml` |
+| Dependabot, templates de issue e de PR | `.github/` |
+| Imagem Docker com uv e usuário não-root | `Dockerfile` |
 
-What `bench/plot.py` produces from a benchmark JSON (here, from shopflow-datagen):
+O que `bench/plot.py` produz a partir de um JSON de benchmark (aqui, do shopflow-datagen):
 
-![Example chart from bench/plot.py](https://raw.githubusercontent.com/silvano-moraes-de-souza/shopflow-datagen/main/docs/assets/throughput_by_scale_rows_per_s.png)
+![Exemplo de gráfico do bench/plot.py](https://raw.githubusercontent.com/silvano-moraes-de-souza/shopflow-datagen/main/docs/assets/throughput_by_scale_rows_per_s.png)
 
-This section is removed from generated projects.
+Esta seção é removida dos projetos gerados.
 <!-- template-only:end -->
 
-<!-- One or two sentences: who has the problem, what breaks without this. -->
+<!-- Uma ou duas frases: quem tem o problema e o que quebra sem isso. -->
 
-## Problem
+## Problema
 
-<!-- The concrete situation. Numbers only if they come from a source or from a run. -->
+<!-- A situação concreta. Números só se vierem de uma fonte ou de uma execução. -->
 
-## Solution
+## Solução
 
-<!-- What this project does about it, in plain terms. -->
+<!-- O que este projeto faz a respeito, em termos simples. -->
 
-## Architecture
+## Arquitetura
 
 ```mermaid
 flowchart LR
     A[Source] --> B[Process] --> C[Sink]
 ```
 
-## Tech stack
+## Stack técnica
 
-| Layer | Choice | Why |
+| Camada | Escolha | Motivo |
 |---|---|---|
-| Language | Python 3.11+ | |
+| Linguagem | Python 3.11+ | |
 
 ## Quickstart
 
@@ -72,51 +72,51 @@ uv sync
 uv run pytest
 ```
 
-With Docker:
+Com Docker:
 
 ```bash
 docker compose up --build
 ```
 
-## Results
+## Resultados
 
-<!-- Every number here comes from results/*.json. Link the file. If there was no gain, say so. -->
+<!-- Todo número aqui vem de results/*.json. Aponte o arquivo. Se não houve ganho, diga isso. -->
 
-| Metric | Value | Source |
+| Métrica | Valor | Fonte |
 |---|---:|---|
 | | | `results/<name>.json` |
 
 ![benchmark](docs/assets/<name>_median_s.png)
 
-Reproduce with `uv run python -m bench.<script>`.
+Reproduza com `uv run python -m bench.<script>`.
 
-## How it works
+## Como funciona
 
-## Project structure
+## Estrutura do projeto
 
 ```
-src/project_template/   application code
-tests/                  pytest suite
-bench/                  benchmark harness and scripts
-results/                raw benchmark output (JSON, committed)
-docs/assets/            charts and images generated from results/
+src/project_template/   código da aplicação
+tests/                  suíte de testes com pytest
+bench/                  harness e scripts de benchmark
+results/                saída bruta do benchmark (JSON, versionada)
+docs/assets/            gráficos e imagens gerados a partir de results/
 ```
 
-## Engineering decisions
+## Decisões de engenharia
 
-| Decision | Alternatives considered | Reason |
+| Decisão | Alternativas consideradas | Motivo |
 |---|---|---|
 | | | |
 
-## Trade-offs and limitations
+## Trade-offs e limitações
 
-## Next steps
+## Próximos passos
 
-## Part of the series
+## Parte da série
 
-This is day XX of [30 Days of Data & Software Engineering](https://github.com/silvano-moraes-de-souza/30-days-data-eng).
-Previous: <!-- link --> · Next: <!-- link -->
+Este é o dia XX de [30 Dias de Dados e Engenharia de Software](https://github.com/silvano-moraes-de-souza/30-days-data-eng).
+Anterior: <!-- link --> · Próximo: <!-- link -->
 
-## Author
+## Autor
 
-Silvano Moraes de Souza · [GitHub](https://github.com/silvano-moraes-de-souza) · [Portfolio](https://silvanomsouza.vercel.app/)
+Silvano Moraes de Souza · [GitHub](https://github.com/silvano-moraes-de-souza) · [Portfólio](https://silvanomsouza.vercel.app/)
